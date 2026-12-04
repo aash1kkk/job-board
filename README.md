@@ -1,6 +1,6 @@
 # Job board
 
-A small job board for a work sample.
+The project is a simple Job Board Application built using Node.js, HTML, CSS, and JavaScript. The main objective was to allow students to save interesting job opportunities and access them later. We implemented a Save button for every job listed on the webpage, allowing users to bookmark jobs they are interested in. We also created a separate Saved Jobs section on the same page to display all bookmarked jobs. On the backend, we implemented three REST API endpoints: POST /api/saved to save a job, GET /api/saved to retrieve saved jobs, and DELETE /api/saved/:jobId to remove a saved job. We used a JSON file (saved-jobs.json) to store saved job IDs, ensuring that saved jobs persist even after refreshing the page or restarting the server. We also implemented duplicate prevention so that saving the same job multiple times does not create duplicate entries. If a user tries to save an invalid job ID, the API returns a clear error instead of crashing. Finally, we wrote automated tests using Node.js's built-in test runner to verify saving, retrieving, deleting, duplicate prevention, error handling, and data persistence. The project keeps the implementation lightweight without requiring any external packages or database.
 
 ## Run it
 
