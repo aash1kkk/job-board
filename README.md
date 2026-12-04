@@ -1,6 +1,6 @@
 # Job board
 
-A small job board for an insiderOne work sample. The jobs and companies are fictional.
+A small job board for a work sample.
 
 ## Run it
 
